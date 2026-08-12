@@ -1,0 +1,18 @@
+anchor=top-right
+group-by=app-name,summary,body
+font=sans-serif 10
+background-color=#131313
+text-color=#f3f3f3
+width=320
+outer-margin=10
+padding=10
+border-size=2
+border-color=#333fff
+default-timeout=5000
+
+[mode=do-not-disturb]
+invisible=true
+
+[urgency=critical]
+layer=overlay
+default-timeout=0
